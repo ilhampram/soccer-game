@@ -1,6 +1,6 @@
-[![Bounty](https://make.fun/badge/bounty/best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Rank](https://make.fun/badge/rank/best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard)
-[![Reward](https://make.fun/badge/reward/best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/ilhampram/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/ilhampram/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 # Solaris Cup
 
